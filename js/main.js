@@ -1875,9 +1875,9 @@ $App.sl22a = localStorage.getItem("sl22a");
 $App.sl23a = localStorage.getItem("sl23a");
 $App.sl24a = localStorage.getItem("sl24a");
 $App.sl25a = localStorage.getItem("sl25a");
+$App.sl03 = localStorage.getItem("sl03");
 $App.sl01 = localStorage.getItem("sl01");
 $App.sl02 = localStorage.getItem("sl02");
-$App.sl03 = localStorage.getItem("sl03");
 $App.sl04 = localStorage.getItem("sl04");
 $App.sl05 = localStorage.getItem("sl05");
 $App.sl06 = localStorage.getItem("sl06");
@@ -7633,7 +7633,6 @@ $scope.TextArea137_change = function() {localStorage.setItem("sl14a",$App.sl14a)
 NeoApp.controller("custom2_Ctrl", function($scope,$rootScope,$route,$timeout,$filter,$window,$animate) {
 $App.NAB.PageNumber = 24;
 $App.NAB.PageID = "custom2";
-$scope.TextInput89_change = function() {localStorage.setItem("custom2",$App.custom2);};
 $scope.TextInput90_change = function() {localStorage.setItem("custom2b",$App.custom2b);};
 $scope.SVGicon31_click = function() {$scope.GotoPage( "landinghomesandbox" );};
 $scope.TextInput91_change = function() {localStorage.setItem("custom2c",$App.custom2c);};
@@ -7723,6 +7722,7 @@ $scope.TextArea523_change = function() {localStorage.setItem("c2factoid5",$App.c
 $scope.PushButton44_click = function() {neoTalkSpeak($App.c2factoid6, "", 1, 1);};
 $scope.TextArea524_change = function() {localStorage.setItem("c2factoid6",$App.c2factoid6);};
 $scope.TextArea557_change = function() {localStorage.setItem("custom2n",$App.custom2n);};
+$scope.TextInput89_change = function() {localStorage.setItem("custom2",$App.custom2);};
 });
 NeoApp.controller("custom3_Ctrl", function($scope,$rootScope,$route,$timeout,$filter,$window,$animate) {
 $App.NAB.PageNumber = 25;
