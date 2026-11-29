@@ -5,7 +5,8 @@ listbox.options[selIndex+increment].value=selValue;listbox.options[selIndex+incr
 $App.NAB={PageList:["landinghomesandbox","heros","Pill1Pill2","Pillone","Pilltwo","POHcwaEF","Factoids","Preloader","PrayerReps","Map","ICP","Money01","steps","Step1","Step2","Step3","Step4","Step5","Step6","Step7","Step8","Next","PreparationKeys","Records-2026","Stages","Back","custom1","custom2","custom3","custom4","custom5","custom6","where1","wwhere1","where2","wwhere2","where3","wwhere3","where4","wwhere4","where5","wwhere5","where6","wwhere6","where7","wwhere7","where8","wwhere8","where9","wwhere9","where10","wwhere10","wwhere11","wwhere12","where11","where12","where14","where15","where16","where17","where18","where19","where20","where21","where22","where23","where24","where13","v4WORKSHOPMAIN","v4Path1","v4Path2","V4DiaryVersionRecord","v4WORKSHOP002","v4WORKSHOP003","mysettings","Man","Healthmanideal","Tools","Howtouse","Health","Prayer1","DailyReps1","skillsphil","VERSION","bacup","oldlaning"],PageEnterEffect:["","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","",""],PageCount:86,PageExitEffect:["","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","",""],PageNumber:1,AppScale:1,PageID:"",Hour:"",Hour24:"",Minute:"",Second:"",Time:"",Time24:"",DateShort:"",DateLong:"",DateFull:"",Month:"",MonthNum:"",WeekNum:"",Day:"",DayNum:"",Year:"",ClientWidth:$window.innerWidth,ClientHeight:$window.innerHeight,WindowWidth:$window.outerWidth,WindowHeight:$window.outerHeight,Orientation:$scope.GetOrientation(),OperatingSystem:"",$Watches:{},$Timers:{},$Audio:{}};$scope.__doUpdate=function(){var Now=new Date();$App.NAB.Hour=$filter("date")(Now,"h");$App.NAB.Hour24=$filter("date")(Now,"H");$App.NAB.Minute=$filter("date")(Now,"mm");$App.NAB.Second=$filter("date")(Now,"ss");$App.NAB.Time=$filter("date")(Now,"mediumTime");$App.NAB.Time24=$filter("date")(Now,"H:mm:ss");$App.NAB.DateShort=$filter("date")(Now,"shortDate");$App.NAB.DateLong=$filter("date")(Now,"longDate");$App.NAB.DateFull=$filter("date")(Now,"fullDate");$App.NAB.Month=$filter("date")(Now,"MMMM");$App.NAB.MonthNum=$filter("date")(Now,"M");$App.NAB.WeekNum=$filter("date")(Now,"w");$App.NAB.Day=$filter("date")(Now,"EEEE");$App.NAB.DayNum=$filter("date")(Now,"d");$App.NAB.Year=$filter("date")(Now,"yyyy");};$scope.__doOrientationChange=function(){$App.NAB.Orientation=$scope.GetOrientation();};$scope.__doResize=function(){$App.NAB.ClientWidth=$window.innerWidth;$App.NAB.ClientHeight=$window.innerHeight;$App.NAB.WindowWidth=$window.outerWidth;$App.NAB.WindowHeight=$window.outerHeight;};$scope.__init=function(){angular.element($window).bind("orientationchange.app",function(){$timeout($scope.__doOrientationChange);});angular.element($window).bind("resize.app",function(){$timeout($scope.__doResize);});$interval($scope.__doUpdate,1000);$App.NAB.OperatingSystem=GetPlatform();$scope.__doUpdate();};
 $scope.Pager1_prevclick = function() {$scope.GotoPrevPage();};
 $scope.Pager1_nextclick = function() {$scope.GotoNextPage();};
-$scope.landinghomesandbox_pageenter = function() {$App.trak1 = localStorage.getItem("trak1");
+$scope.landinghomesandbox_pageenter = function() {$App.heros = localStorage.getItem("heros");
+$App.trak1 = localStorage.getItem("trak1");
 $App.trak2 = localStorage.getItem("trak2");
 $App.trak3 = localStorage.getItem("trak3");
 $App.trak4 = localStorage.getItem("trak4");
@@ -4688,6 +4689,7 @@ $scope.Image2_click = function() {if ($App.heros == "heros") {
 $scope.GotoPage( "heros" );
 } else {
 };};
+$scope.TextInput262_change = function() {localStorage.setItem("heros",$App.heros);};
 });
 NeoApp.controller("heros_Ctrl", function($scope,$rootScope,$route,$timeout,$filter,$window,$animate) {
 $App.NAB.PageNumber = 2;
@@ -4704,8 +4706,9 @@ $scope.SVGicon109_click = function() {window.open("https://www.youtube.com/watch
 $scope.Headline456_click = function() {window.open("https://www.youtube.com/watch?v=HOnaepanIDg", "_blank");};
 $scope.SVGicon127_click = function() {window.open("https://www.youtube.com/watch?v=-gfIgA-PYyQ&list=PLEOUrrGeD8mLibxXPlKUufQxNt_fCdJFA&in", "_blank");};
 $scope.Headline457_click = function() {window.open("https://www.youtube.com/watch?v=-gfIgA-PYyQ&list=PLEOUrrGeD8mLibxXPlKUufQxNt_fCdJFA&in", "_blank");};
-$scope.PushButton75_click = function() {neoTalkSpeak("They belived in you before you belived in yourself ", "?", 1, 1);};
+$scope.PushButton75_click = function() {neoTalkSpeak("They believed in you before you belived in yourself ", "?", 1, 1);};
 $scope.Headline459_click = function() {window.open("https://www.youtube.com/watch?v=-gfIgA-PYyQ&list=PLEOUrrGeD8mLibxXPlKUufQxNt_fCdJFA&in", "_blank");};
+$scope.SVGicon128_click = function() {$scope.GotoPage( "landinghomesandbox" );};
 });
 NeoApp.controller("Pill1Pill2_Ctrl", function($scope,$rootScope,$route,$timeout,$filter,$window,$animate) {
 $App.NAB.PageNumber = 3;
