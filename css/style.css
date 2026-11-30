@@ -9,7 +9,7 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #TextArea554 {position:absolute;left:368px;top:-2px;width:700px;height:1843px;margin:0;color:white;background-color:#383838}
 #TextInput263 {position:absolute;left:9px;top:48px;width:58px;height:60px;margin:0;background-color:#383838}
 #TextInput264 {position:absolute;left:390px;top:64px;width:329px;height:124px;margin:0;background-color:#383838}
-#Rectangle16 {position:absolute;left:-7px;top:870px;width:375px;height:768px;margin:0;fill:#383838}
+#Rectangle16 {position:absolute;left:-3px;top:661px;width:371px;height:977px;margin:0;fill:#383838}
 #NumericInput4 {position:absolute;left:8px;top:29px;width:32px;height:24px;margin:0;opacity:0.05}
 #Headline737 {position:absolute;left:46px;top:12px;width:272px;height:24px;margin:0;color:yellow;font-size:7pt;font-weight:600;text-align:center}
 #Headline737:hover {color:green}
@@ -78,16 +78,16 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #SVGicon114:hover {fill:lime}
 #SVGicon115 {position:absolute;left:107px;top:115px;width:32px;height:35px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
 #SVGicon115:hover {fill:lime}
-#Container155 {position:absolute;left:186px;top:830px;width:154px;height:94px;margin:0;color:#383838;background-color:#383838;border-color:#707070;border-style:solid;border-width:1px;overflow-x:hidden;overflow-y:hidden}
-#Container155:hover {border-bottom:2px solid lime;border-color:lime;border-style:solid}
+#Container155 {position:absolute;left:184px;top:531px;width:166px;height:131px;margin:0;color:#383838;background-color:#383838;border-color:#707070;border-style:solid;border-width:1px;overflow-x:hidden;overflow-y:hidden}
+#Container155:hover {border-bottom:3px solid lime;border-color:lime;border-style:solid}
 #Headline751 {position:absolute;left:2px;top:5px;width:82px;height:38px;margin:0;color:white;font-family:Times New Roman,Times,serif;font-size:9pt;font-weight:600;line-height:90%;text-align:center}
 #Headline751:hover {color:orange}
-#Headline752 {position:absolute;left:25px;top:61px;width:49px;height:28px;margin:0;color:white;font-size:14pt;text-align:center}
+#Headline752 {position:absolute;left:25px;top:77px;width:49px;height:28px;margin:0;color:white;font-size:14pt;text-align:center}
 #Headline753 {position:absolute;left:3px;top:44px;width:76px;height:15px;margin:0;color:white;font-family:Times New Roman,Times,serif;font-size:8pt;font-weight:600;line-height:90%;text-align:center}
 #Headline753:hover {color:lime}
-#Headline754 {position:absolute;left:85px;top:4px;width:62px;height:56px;margin:0;color:white;font-size:32pt;text-align:center}
-#Headline755 {position:absolute;left:87px;top:60px;width:49px;height:28px;margin:0;color:white;font-size:14pt;text-align:center}
-#Container156 {position:absolute;left:1px;top:74px;width:22px;height:17px;margin:0;color:white;font-size:7pt;text-align:center;background-color:#383838;border-style:solid;border-width:1px;overflow-x:hidden;overflow-y:hidden}
+#Headline754 {position:absolute;left:77px;top:4px;width:84px;height:56px;margin:0;color:white;font-size:32pt;text-align:center}
+#Headline755 {position:absolute;left:87px;top:76px;width:49px;height:28px;margin:0;color:white;font-size:14pt;text-align:center}
+#Container156 {position:absolute;left:3px;top:111px;width:22px;height:17px;margin:0;color:white;font-size:7pt;text-align:center;background-color:#383838;border-style:solid;border-width:1px;overflow-x:hidden;overflow-y:hidden}
 #Container156:hover {color:red;font-weight:800}
 #Container157 {position:absolute;left:13px;top:932px;width:154px;height:94px;margin:0;color:#383838;background-color:#383838;border-color:#707070;border-style:solid;border-width:1px;overflow-x:hidden;overflow-y:hidden}
 #Container157:hover {border-bottom:2px solid lime;border-color:lime;border-style:solid}
@@ -115,16 +115,16 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #Container161:hover {color:red;font-weight:800}
 #Container162 {position:absolute;left:1px;top:74px;width:22px;height:17px;margin:0;color:white;font-size:7pt;text-align:center;background-color:#383838;border-style:solid;border-width:1px;overflow-x:hidden;overflow-y:hidden}
 #Container162:hover {color:red;font-weight:800}
-#Container163 {position:absolute;left:14px;top:830px;width:154px;height:94px;margin:0;color:#383838;background-color:#383838;border-color:#707070;border-style:solid;border-width:1px;overflow-x:hidden;overflow-y:hidden}
-#Container163:hover {border-bottom:2px solid lime;border-color:lime;border-style:solid}
+#Container163 {position:absolute;left:7px;top:531px;width:173px;height:132px;margin:0;color:#383838;background-color:#383838;border-color:#707070;border-style:solid;border-width:1px;overflow-x:hidden;overflow-y:hidden}
+#Container163:hover {border-bottom:3px solid lime;border-color:lime;border-style:solid}
 #Headline769 {position:absolute;left:2px;top:5px;width:82px;height:38px;margin:0;color:white;font-family:Times New Roman,Times,serif;font-size:9pt;font-weight:600;line-height:90%;text-align:center}
 #Headline769:hover {color:orange}
-#Headline770 {position:absolute;left:26px;top:61px;width:49px;height:28px;margin:0;color:white;font-size:14pt;text-align:center}
+#Headline770 {position:absolute;left:26px;top:77px;width:49px;height:28px;margin:0;color:white;font-size:14pt;text-align:center}
 #Headline779 {position:absolute;left:3px;top:44px;width:76px;height:15px;margin:0;color:white;font-family:Times New Roman,Times,serif;font-size:8pt;font-weight:600;line-height:90%;text-align:center}
 #Headline779:hover {color:lime}
-#Headline780 {position:absolute;left:86px;top:61px;width:49px;height:28px;margin:0;color:white;font-size:14pt;text-align:center}
-#Headline781 {position:absolute;left:85px;top:4px;width:62px;height:56px;margin:0;color:white;font-size:32pt;text-align:center}
-#Container164 {position:absolute;left:1px;top:74px;width:22px;height:17px;margin:0;color:white;font-size:7pt;text-align:center;background-color:#383838;border-style:solid;border-width:1px;overflow-x:hidden;overflow-y:hidden}
+#Headline780 {position:absolute;left:86px;top:77px;width:49px;height:28px;margin:0;color:white;font-size:14pt;text-align:center}
+#Headline781 {position:absolute;left:77px;top:4px;width:89px;height:56px;margin:0;color:white;font-size:32pt;text-align:center}
+#Container164 {position:absolute;left:4px;top:112px;width:22px;height:17px;margin:0;color:white;font-size:7pt;text-align:center;background-color:#383838;border-style:solid;border-width:1px;overflow-x:hidden;overflow-y:hidden}
 #Container164:hover {color:red;font-weight:800}
 #Container165 {position:absolute;left:13px;top:1032px;width:154px;height:94px;margin:0;color:#383838;background-color:#383838;border-color:#707070;border-style:solid;border-width:1px;overflow-x:hidden;overflow-y:hidden}
 #Container165:hover {border-bottom:2px solid lime;border-color:lime;border-style:solid}
@@ -438,8 +438,8 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #Headline945:hover {color:white}
 #SVGicon119 {position:absolute;left:75px;top:117px;width:25px;height:38px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
 #SVGicon125 {position:absolute;left:255px;top:62px;width:56px;height:36px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
-#TextArea555 {position:absolute;left:384px;top:373px;width:157px;height:237px;margin:0;color:white;font-size:8pt;font-weight:600;background-color:#383838;border-color:#D0EA2B}
-#TextArea556 {position:absolute;left:557px;top:374px;width:154px;height:237px;margin:0;color:white;font-size:8pt;background-color:#383838;border-color:#D0EA2B}
+#TextArea555 {position:absolute;left:384px;top:225px;width:157px;height:385px;margin:0;color:white;font-size:8pt;font-weight:600;background-color:#383838;border-color:#D0EA2B}
+#TextArea556 {position:absolute;left:557px;top:225px;width:154px;height:386px;margin:0;color:white;font-size:8pt;background-color:#383838;border-color:#D0EA2B}
 #Container212 {position:absolute;left:371px;top:30px;width:28px;height:17px;margin:0;color:white;font-size:7pt;text-align:center;background-color:#383838;border-style:solid;border-width:1px;overflow-x:hidden;overflow-y:hidden}
 #Container213 {position:absolute;left:13px;top:1827px;width:154px;height:94px;margin:0;color:#383838;background-color:#383838;border-color:#707070;border-style:solid;border-width:1px;overflow-x:hidden;overflow-y:hidden}
 #Container213:hover {border-bottom:2px solid lime;border-color:lime;border-style:solid}
@@ -500,7 +500,7 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #Headline975 {position:absolute;left:194px;top:88px;width:63px;height:18px;margin:0;color:white;font-size:11pt}
 #Headline975:hover {color:lime}
 #Headline975:focus {color:white}
-#Rectangle17 {position:absolute;left:128px;top:175px;width:112px;height:392px;margin:0;fill:#383838;stroke:#00FF00;stroke-width:1px}
+#Rectangle17 {position:absolute;left:128px;top:175px;width:112px;height:347px;margin:0;fill:#383838;stroke:#00FF00;stroke-width:1px}
 #Headline977 {position:absolute;left:130px;top:176px;width:110px;height:36px;margin:0;color:#00FFFF;font-size:11pt;text-align:center}
 #Headline977:hover {color:#FFFFFF}
 #Headline980 {position:absolute;left:130px;top:211px;width:107px;height:67px;margin:0;color:white;font-size:9pt;font-weight:600;line-height:120%;text-align:center}
@@ -509,7 +509,7 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #Headline982 {position:absolute;left:129px;top:277px;width:108px;height:80px;margin:0;color:white;font-size:8pt;font-weight:300;line-height:120%;text-align:center}
 #Headline982:hover {color:lime}
 #Headline982:focus {color:white}
-#Rectangle18 {position:absolute;left:244px;top:175px;width:112px;height:394px;margin:0;fill:#383838;stroke:#00FF00;stroke-width:1px}
+#Rectangle18 {position:absolute;left:244px;top:175px;width:112px;height:347px;margin:0;fill:#383838;stroke:#00FF00;stroke-width:1px}
 #Headline946 {position:absolute;left:246px;top:212px;width:108px;height:67px;margin:0;color:white;font-size:9pt;font-weight:600;line-height:120%;text-align:center}
 #Headline946:hover {color:lime}
 #Headline946:focus {color:white}
@@ -520,44 +520,42 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #Headline983:focus {color:white}
 #Headline265 {position:absolute;left:335px;top:151px;width:20px;height:21px;margin:0;color:#FF0000}
 #Headline266 {position:absolute;left:217px;top:151px;width:20px;height:21px;margin:0;color:#FF0000}
-#Rectangle13 {position:absolute;left:-3px;top:603px;width:122px;height:224px;margin:0;fill:#383838;stroke:#00FF00;stroke-width:1px}
-#Headline274 {position:absolute;left:3px;top:641px;width:108px;height:67px;margin:0;color:white;font-size:9pt;font-weight:600;line-height:120%;text-align:center}
+#Rectangle13 {position:absolute;left:3px;top:691px;width:122px;height:224px;margin:0;fill:#383838;stroke:#00FF00;stroke-width:1px}
+#Headline274 {position:absolute;left:16px;top:728px;width:108px;height:67px;margin:0;color:white;font-size:9pt;font-weight:600;line-height:120%;text-align:center}
 #Headline274:hover {color:lime}
 #Headline274:focus {color:white}
-#Headline275 {position:absolute;left:4px;top:711px;width:108px;height:113px;margin:0;color:white;font-size:8pt;font-weight:300;line-height:120%;text-align:center}
+#Headline275 {position:absolute;left:10px;top:798px;width:108px;height:113px;margin:0;color:white;font-size:8pt;font-weight:300;line-height:120%;text-align:center}
 #Headline275:hover {color:lime}
 #Headline275:focus {color:white}
-#Rectangle14 {position:absolute;left:122px;top:603px;width:112px;height:224px;margin:0;fill:#383838;stroke:#00FF00;stroke-width:1px}
-#Headline279 {position:absolute;left:124px;top:639px;width:107px;height:67px;margin:0;color:white;font-size:9pt;font-weight:600;line-height:120%;text-align:center}
+#Rectangle14 {position:absolute;left:128px;top:691px;width:112px;height:224px;margin:0;fill:#383838;stroke:#00FF00;stroke-width:1px}
+#Headline279 {position:absolute;left:130px;top:726px;width:107px;height:67px;margin:0;color:white;font-size:9pt;font-weight:600;line-height:120%;text-align:center}
 #Headline279:hover {color:lime}
 #Headline279:focus {color:white}
-#Headline313 {position:absolute;left:123px;top:710px;width:108px;height:115px;margin:0;color:white;font-size:8pt;font-weight:300;line-height:120%;text-align:center}
+#Headline313 {position:absolute;left:129px;top:797px;width:108px;height:115px;margin:0;color:white;font-size:8pt;font-weight:300;line-height:120%;text-align:center}
 #Headline313:hover {color:lime}
 #Headline313:focus {color:white}
-#Rectangle19 {position:absolute;left:238px;top:603px;width:112px;height:224px;margin:0;fill:#383838;stroke:#00FF00;stroke-width:1px}
-#Headline422 {position:absolute;left:240px;top:640px;width:108px;height:67px;margin:0;color:white;font-size:9pt;font-weight:600;line-height:120%;text-align:center}
+#Rectangle19 {position:absolute;left:244px;top:691px;width:112px;height:224px;margin:0;fill:#383838;stroke:#00FF00;stroke-width:1px}
+#Headline422 {position:absolute;left:246px;top:727px;width:108px;height:67px;margin:0;color:white;font-size:9pt;font-weight:600;line-height:120%;text-align:center}
 #Headline422:hover {color:lime}
 #Headline422:focus {color:white}
-#Headline424 {position:absolute;left:247px;top:604px;width:95px;height:36px;margin:0;color:#00FFFF;font-size:11pt;text-align:center}
+#Headline424 {position:absolute;left:251px;top:695px;width:95px;height:36px;margin:0;color:#00FFFF;font-size:11pt;text-align:center}
 #Headline424:hover {color:#FFFFFF}
-#Headline425 {position:absolute;left:240px;top:710px;width:108px;height:116px;margin:0;color:white;font-size:8pt;font-weight:300;line-height:120%;text-align:center}
+#Headline425 {position:absolute;left:246px;top:797px;width:108px;height:116px;margin:0;color:white;font-size:8pt;font-weight:300;line-height:120%;text-align:center}
 #Headline425:hover {color:lime}
 #Headline425:focus {color:white}
-#Headline267 {position:absolute;left:132px;top:604px;width:95px;height:36px;margin:0;color:#00FFFF;font-size:11pt;text-align:center}
+#Headline267 {position:absolute;left:138px;top:692px;width:95px;height:36px;margin:0;color:#00FFFF;font-size:11pt;text-align:center}
 #Headline267:hover {color:#FFFFFF}
-#Headline278 {position:absolute;left:8px;top:607px;width:95px;height:36px;margin:0;color:#00FFFF;font-size:11pt;text-align:center}
+#Headline278 {position:absolute;left:18px;top:694px;width:95px;height:36px;margin:0;color:#00FFFF;font-size:11pt;text-align:center}
 #Headline278:hover {color:#FFFFFF}
-#Headline426 {position:absolute;left:213px;top:580px;width:20px;height:21px;margin:0;color:#FF0000}
-#Headline427 {position:absolute;left:329px;top:580px;width:20px;height:21px;margin:0;color:#FF0000}
+#Headline426 {position:absolute;left:213px;top:667px;width:20px;height:21px;margin:0;color:#FF0000}
+#Headline427 {position:absolute;left:329px;top:667px;width:20px;height:21px;margin:0;color:#FF0000}
 #Headline429 {position:absolute;left:129px;top:155px;width:86px;height:18px;margin:0;color:white;font-size:10pt}
 #Headline430 {position:absolute;left:247px;top:156px;width:86px;height:18px;margin:0;color:white;font-size:10pt}
-#Headline432 {position:absolute;left:125px;top:585px;width:86px;height:18px;margin:0;color:white;font-size:10pt}
-#Headline433 {position:absolute;left:240px;top:585px;width:86px;height:18px;margin:0;color:white;font-size:10pt}
 #Headline434 {position:absolute;left:130px;top:156px;width:86px;height:18px;margin:0;color:#00FFFF;font-size:10pt}
 #Headline435 {position:absolute;left:248px;top:157px;width:86px;height:18px;margin:0;color:#00FFFF;font-size:10pt}
-#Headline437 {position:absolute;left:126px;top:586px;width:86px;height:18px;margin:0;color:#00FFFF;font-size:10pt}
-#Headline438 {position:absolute;left:241px;top:586px;width:86px;height:18px;margin:0;color:#00FFFF;font-size:10pt}
-#Rectangle15 {position:absolute;left:4px;top:176px;width:112px;height:390px;margin:0;fill:#383838;stroke:#00FF00;stroke-width:1px}
+#Headline437 {position:absolute;left:126px;top:673px;width:86px;height:18px;margin:0;color:#00FFFF;font-size:10pt}
+#Headline438 {position:absolute;left:241px;top:673px;width:86px;height:18px;margin:0;color:#00FFFF;font-size:10pt}
+#Rectangle15 {position:absolute;left:4px;top:176px;width:112px;height:347px;margin:0;fill:#383838;stroke:#00FF00;stroke-width:1px}
 #Headline217 {position:absolute;left:6px;top:183px;width:110px;height:23px;margin:0;color:#00FFFF;font-size:11pt;text-align:center}
 #Headline217:hover {color:#FFFFFF}
 #Headline233 {position:absolute;left:6px;top:213px;width:107px;height:67px;margin:0;color:white;font-size:9pt;font-weight:600;line-height:120%;text-align:center}
@@ -575,25 +573,46 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #Headline236 {position:absolute;left:323px;top:7px;width:32px;height:24px;margin:0;font-size:15pt;font-weight:600;text-align:center}
 #Headline236:hover {color:#FE2712}
 #Headline428 {position:absolute;left:-132px;top:508px;width:123px;height:50px;margin:0;}
-#Headline431 {position:absolute;left:9px;top:366px;width:103px;height:197px;margin:0;color:#A8A8A8;font-size:8pt;font-weight:600}
+#Headline431 {position:absolute;left:9px;top:360px;width:103px;height:162px;margin:0;color:#A8A8A8;font-size:8pt;font-weight:600}
 #Image2 {position:absolute;left:250px;top:30px;width:41px;height:25px;margin:0;}
 #Image2:focus {border-bottom:1px solid #00FF00;border-color:#00FF00}
 #TextInput262 {position:absolute;left:127px;top:35px;width:111px;height:21px;margin:0;color:#E0E0E0;font-family:Times New Roman,Times,serif;font-size:9pt;text-align:center;background-color:#383838}
-#Home {position:relative;width:100%;height:100%;overflow:auto;;background-color:#383838}
+#game1 {position:relative;width:100%;height:100%;overflow:auto;;background-color:#383838}
+#Image1 {position:absolute;left:41px;top:102px;width:287px;height:458px;margin:0;}
+#ball01 {position:absolute;left:84px;top:137px;width:60px;height:46px;margin:0;}
 #Headline460 {position:absolute;left:7px;top:577px;width:174px;height:52px;margin:0;color:#E0E0E0;font-family:Times New Roman,Times,serif;font-size:32pt;font-style:italic;text-align:center;text-shadow:4px 4px 6px grey}
 #Headline461 {position:absolute;left:183px;top:576px;width:167px;height:52px;margin:0;color:#E0E0E0;font-family:Times New Roman,Times,serif;font-size:32pt;font-style:italic;text-align:center;text-shadow:4px 4px 6px grey}
-#Headline462 {position:absolute;left:33px;top:22px;width:312px;height:52px;margin:0;color:#E0E0E0;font-family:Times New Roman,Times,serif;font-size:32pt;font-style:italic;text-align:center;text-shadow:4px 4px 6px grey}
-#Image1 {position:absolute;left:41px;top:102px;width:287px;height:458px;margin:0;}
+#Headline462 {position:absolute;left:30px;top:34px;width:312px;height:52px;margin:0;color:#E0E0E0;font-family:Times New Roman,Times,serif;font-size:32pt;font-style:italic;text-align:center;text-shadow:4px 4px 6px grey}
 #SVGicon135 {position:absolute;left:297px;top:14px;width:52px;height:36px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
 #SVGicon135:hover {fill:lime}
 #Line88 {position:absolute;left:74px;top:297px;width:16px;height:3px;margin:0;stroke:#00FF00;stroke-width:1px}
 #Line89 {position:absolute;left:145px;top:297px;width:16px;height:3px;margin:0;stroke:#00FF00;stroke-width:1px}
 #Line90 {position:absolute;left:218px;top:297px;width:16px;height:3px;margin:0;stroke:#00FF00;stroke-width:1px}
 #Line91 {position:absolute;left:287px;top:297px;width:16px;height:3px;margin:0;stroke:#00FF00;stroke-width:1px}
-#Ellipse20 {position:absolute;left:89px;top:233px;width:50px;height:40px;margin:0;fill:red;stroke:#E0E0E0;stroke-width:1px}
-#Ellipse22 {position:absolute;left:162px;top:278px;width:50px;height:40px;margin:0;fill:red;stroke:#E0E0E0;stroke-width:1px}
-#Ellipse23 {position:absolute;left:236px;top:279px;width:50px;height:40px;margin:0;fill:red;stroke:#E0E0E0;stroke-width:1px}
-#Ellipse24 {position:absolute;left:114px;top:479px;width:50px;height:40px;margin:0;fill:red;stroke:#E0E0E0;stroke-width:1px}
+#ball02 {position:absolute;left:157px;top:138px;width:60px;height:46px;margin:0;}
+#ball03 {position:absolute;left:233px;top:138px;width:60px;height:46px;margin:0;}
+#ball04 {position:absolute;left:84px;top:184px;width:60px;height:46px;margin:0;}
+#ball05 {position:absolute;left:157px;top:185px;width:60px;height:46px;margin:0;}
+#ball06 {position:absolute;left:233px;top:185px;width:60px;height:46px;margin:0;}
+#ball07 {position:absolute;left:84px;top:230px;width:60px;height:46px;margin:0;}
+#ball08 {position:absolute;left:157px;top:231px;width:60px;height:46px;margin:0;}
+#ball09 {position:absolute;left:233px;top:231px;width:60px;height:46px;margin:0;}
+#ball10 {position:absolute;left:84px;top:277px;width:60px;height:46px;margin:0;}
+#ball11 {position:absolute;left:157px;top:278px;width:60px;height:46px;margin:0;}
+#ball12 {position:absolute;left:233px;top:278px;width:60px;height:46px;margin:0;}
+#ball13 {position:absolute;left:84px;top:323px;width:60px;height:46px;margin:0;}
+#ball14 {position:absolute;left:157px;top:324px;width:60px;height:46px;margin:0;}
+#ball15 {position:absolute;left:233px;top:324px;width:60px;height:46px;margin:0;}
+#ball16 {position:absolute;left:84px;top:369px;width:60px;height:46px;margin:0;}
+#ball17 {position:absolute;left:157px;top:370px;width:60px;height:46px;margin:0;}
+#ball18 {position:absolute;left:233px;top:370px;width:60px;height:46px;margin:0;}
+#ball19 {position:absolute;left:84px;top:415px;width:60px;height:46px;margin:0;}
+#ball20 {position:absolute;left:157px;top:416px;width:60px;height:46px;margin:0;}
+#ball21 {position:absolute;left:233px;top:416px;width:60px;height:46px;margin:0;}
+#ball22 {position:absolute;left:110px;top:477px;width:60px;height:46px;margin:0;}
+#ball23 {position:absolute;left:205px;top:477px;width:60px;height:46px;margin:0;}
+#Headline432 {position:absolute;left:29px;top:35px;width:312px;height:52px;margin:0;color:#E0E0E0;font-family:Times New Roman,Times,serif;font-size:32pt;font-style:italic;text-align:center;text-shadow:4px 4px 6px grey}
+#Headline432:hover {color:#A8A8A8}
 #heros {position:relative;width:100%;height:100%;overflow:auto;;background-color:#383838}
 #Headline451 {position:absolute;left:51px;top:20px;width:274px;height:63px;margin:0;color:#E0E0E0;font-family:Times New Roman,Times,serif;font-size:32pt;font-style:italic;text-align:center;text-shadow:4px 4px 6px grey}
 #SVGicon105 {position:absolute;left:35px;top:88px;width:66px;height:55px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
