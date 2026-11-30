@@ -579,6 +579,21 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #Image2 {position:absolute;left:250px;top:30px;width:41px;height:25px;margin:0;}
 #Image2:focus {border-bottom:1px solid #00FF00;border-color:#00FF00}
 #TextInput262 {position:absolute;left:127px;top:35px;width:111px;height:21px;margin:0;color:#E0E0E0;font-family:Times New Roman,Times,serif;font-size:9pt;text-align:center;background-color:#383838}
+#Home {position:relative;width:100%;height:100%;overflow:auto;;background-color:#383838}
+#Headline460 {position:absolute;left:7px;top:577px;width:174px;height:52px;margin:0;color:#E0E0E0;font-family:Times New Roman,Times,serif;font-size:32pt;font-style:italic;text-align:center;text-shadow:4px 4px 6px grey}
+#Headline461 {position:absolute;left:183px;top:576px;width:167px;height:52px;margin:0;color:#E0E0E0;font-family:Times New Roman,Times,serif;font-size:32pt;font-style:italic;text-align:center;text-shadow:4px 4px 6px grey}
+#Headline462 {position:absolute;left:33px;top:22px;width:312px;height:52px;margin:0;color:#E0E0E0;font-family:Times New Roman,Times,serif;font-size:32pt;font-style:italic;text-align:center;text-shadow:4px 4px 6px grey}
+#Image1 {position:absolute;left:41px;top:102px;width:287px;height:458px;margin:0;}
+#SVGicon135 {position:absolute;left:297px;top:14px;width:52px;height:36px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
+#SVGicon135:hover {fill:lime}
+#Line88 {position:absolute;left:74px;top:297px;width:16px;height:3px;margin:0;stroke:#00FF00;stroke-width:1px}
+#Line89 {position:absolute;left:145px;top:297px;width:16px;height:3px;margin:0;stroke:#00FF00;stroke-width:1px}
+#Line90 {position:absolute;left:218px;top:297px;width:16px;height:3px;margin:0;stroke:#00FF00;stroke-width:1px}
+#Line91 {position:absolute;left:287px;top:297px;width:16px;height:3px;margin:0;stroke:#00FF00;stroke-width:1px}
+#Ellipse20 {position:absolute;left:89px;top:233px;width:50px;height:40px;margin:0;fill:red;stroke:#E0E0E0;stroke-width:1px}
+#Ellipse22 {position:absolute;left:162px;top:278px;width:50px;height:40px;margin:0;fill:red;stroke:#E0E0E0;stroke-width:1px}
+#Ellipse23 {position:absolute;left:236px;top:279px;width:50px;height:40px;margin:0;fill:red;stroke:#E0E0E0;stroke-width:1px}
+#Ellipse24 {position:absolute;left:114px;top:479px;width:50px;height:40px;margin:0;fill:red;stroke:#E0E0E0;stroke-width:1px}
 #heros {position:relative;width:100%;height:100%;overflow:auto;;background-color:#383838}
 #Headline451 {position:absolute;left:51px;top:20px;width:274px;height:63px;margin:0;color:#E0E0E0;font-family:Times New Roman,Times,serif;font-size:32pt;font-style:italic;text-align:center;text-shadow:4px 4px 6px grey}
 #SVGicon105 {position:absolute;left:35px;top:88px;width:66px;height:55px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
