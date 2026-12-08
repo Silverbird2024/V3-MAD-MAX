@@ -62,11 +62,10 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #Line90 {position:absolute;left:-1063px;top:-10px;width:16px;height:3px;margin:0;stroke:#00FF00;stroke-width:1px}
 #Line91 {position:absolute;left:-1063px;top:-10px;width:16px;height:3px;margin:0;stroke:#00FF00;stroke-width:1px}
 #SVGicon129 {position:absolute;left:325px;top:18px;width:40px;height:32px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
-#PushButton76 {position:absolute;left:189px;top:593px;width:94px;height:36px;margin:0;font-size:6pt;opacity:0.43}
-#PushButton76:hover {color:lime}
-#PushButton77 {position:absolute;left:86px;top:594px;width:94px;height:36px;margin:0;font-size:6pt;opacity:0.43}
-#PushButton77:hover {color:lime}
 #Headline460 {position:absolute;left:334px;top:104px;width:31px;height:415px;margin:0;color:#A8A8A8;font-size:9pt}
+#ball01b {position:absolute;left:75px;top:104px;width:60px;height:46px;margin:0;opacity:0.16}
+#PushButton78 {position:absolute;left:126px;top:624px;width:26px;height:25px;margin:0;opacity:0.39}
+#PushButton79 {position:absolute;left:217px;top:624px;width:26px;height:25px;margin:0;opacity:0.39}
 #landinghomesandbox {position:relative;width:100%;height:100%;overflow:auto;;background-color:#383838}
 #TextArea554 {position:absolute;left:368px;top:-2px;width:700px;height:1843px;margin:0;color:white;background-color:#383838}
 #TextInput263 {position:absolute;left:9px;top:48px;width:58px;height:60px;margin:0;background-color:#383838}
