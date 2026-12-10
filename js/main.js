@@ -7102,7 +7102,7 @@ $scope.TextArea585_change = function() {localStorage.setItem("custom3ct",$App.cu
 $scope.PushButton97_click = function() {neoTalkSpeak($App.custom3d, "", 1, 1);};
 $scope.TextArea586_change = function() {localStorage.setItem("custom3dt",$App.custom3dt);};
 $scope.TextArea587_change = function() {localStorage.setItem("custom3d",$App.custom3d);};
-$scope.TextArea588_change = function() {localStorage.setItem("custom1c",$App.custom1c);};
+$scope.TextArea588_change = function() {localStorage.setItem("custom3c",$App.custom3c);};
 $scope.TextArea589_change = function() {localStorage.setItem("custom3b",$App.custom3b);};
 });
 NeoApp.controller("heros_Ctrl", function($scope,$rootScope,$route,$timeout,$filter,$window,$animate) {
