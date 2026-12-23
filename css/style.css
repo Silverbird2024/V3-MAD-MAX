@@ -17,8 +17,7 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #PushButton80:hover {color:green;font-size:9pt}
 #Headline738 {position:absolute;left:163px;top:3170px;width:169px;height:44px;margin:0;color:WHITE;font-size:14pt;text-align:center}
 #Headline738:hover {color:ORANGE;text-shadow:4px 4px 6px grey}
-#SVGicon110 {position:absolute;left:149px;top:59px;width:44px;height:45px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
-#SVGicon111 {position:absolute;left:80px;top:56px;width:45px;height:47px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
+#SVGicon111 {position:absolute;left:81px;top:72px;width:35px;height:38px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
 #Headline739 {position:absolute;left:319px;top:63px;width:31px;height:39px;margin:0;color:#A8A8A8;font-weight:800}
 #Headline740 {position:absolute;left:97px;top:3196px;width:15px;height:17px;margin:0;color:White;font-size:10pt;font-weight:600}
 #SVGicon112 {position:absolute;left:58px;top:3171px;width:71px;height:64px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
@@ -51,7 +50,7 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #Headline748:hover {color:orange}
 #Headline749 {position:absolute;left:147px;top:3365px;width:89px;height:20px;margin:0;color:white;font-size:9pt;text-align:center}
 #Headline749:hover {color:orange}
-#SVGicon113 {position:absolute;left:14px;top:57px;width:56px;height:46px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
+#SVGicon113 {position:absolute;left:16px;top:52px;width:29px;height:28px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
 #Line98 {position:absolute;left:-1081px;top:1237px;width:326px;height:4px;margin:0;stroke:#00FFFF;stroke-dasharray:2,2;stroke-width:2px}
 #Line98:hover {stroke:#00FF00;stroke-dasharray:10,5,5,5;stroke-width:2px}
 #Line99 {position:absolute;left:-1081px;top:1237px;width:326px;height:4px;margin:0;stroke:#00FFFF;stroke-dasharray:2,2;stroke-width:2px}
@@ -74,7 +73,7 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #Headline750 {position:absolute;left:213px;top:61px;width:47px;height:18px;margin:0;color:white;font-size:11pt}
 #Headline750:hover {color:lime}
 #Headline750:focus {color:white}
-#SVGicon114 {position:absolute;left:8px;top:111px;width:58px;height:50px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
+#SVGicon114 {position:absolute;left:13px;top:78px;width:29px;height:30px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
 #SVGicon114:hover {fill:lime}
 #Container155 {position:absolute;left:186px;top:408px;width:166px;height:131px;margin:0;color:#383838;background-color:#383838;border-color:#707070;border-style:solid;border-width:1px;overflow-x:hidden;overflow-y:hidden}
 #Container155:hover {border-bottom:3px solid lime;border-color:lime;border-style:solid}
@@ -422,7 +421,7 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #Headline940 {position:absolute;left:77px;top:61px;width:58px;height:28px;margin:0;color:white;font-size:14pt;text-align:center}
 #Headline941 {position:absolute;left:95px;top:761px;width:152px;height:31px;margin:0;color:#E0E0E0}
 #Headline942 {position:absolute;left:386px;top:1233px;width:325px;height:24px;margin:0;color:yellow;font-size:15pt;background-color:#383838}
-#SVGicon116 {position:absolute;left:274px;top:120px;width:23px;height:26px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
+#SVGicon116 {position:absolute;left:45px;top:83px;width:26px;height:26px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
 #SVGicon116:hover {fill:lime}
 #SVGicon117 {position:absolute;left:646px;top:1118px;width:55px;height:50px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
 #SVGicon117:hover {fill:lime}
@@ -434,7 +433,7 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #Headline944:hover {color:green}
 #Headline945 {position:absolute;left:396px;top:1150px;width:253px;height:32px;margin:0;color:yellow;font-size:18pt;font-weight:600}
 #Headline945:hover {color:white}
-#SVGicon119 {position:absolute;left:80px;top:119px;width:25px;height:38px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
+#SVGicon119 {position:absolute;left:52px;top:49px;width:21px;height:33px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
 #SVGicon125 {position:absolute;left:260px;top:64px;width:56px;height:36px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
 #TextArea555 {position:absolute;left:372px;top:1267px;width:157px;height:385px;margin:0;color:white;font-size:8pt;font-weight:600;background-color:#383838;border-color:#D0EA2B}
 #TextArea556 {position:absolute;left:545px;top:1267px;width:154px;height:386px;margin:0;color:white;font-size:8pt;background-color:#383838;border-color:#D0EA2B}
@@ -486,15 +485,15 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #Headline970 {position:absolute;left:367px;top:2295px;width:329px;height:2534px;margin:0;color:white;font-size:9pt}
 #Ellipse21 {position:absolute;left:325px;top:54px;width:13px;height:14px;margin:0;fill:#FD5308;stroke:white;stroke-width:1px}
 #Ellipse21:hover {fill:#FD5308}
-#Headline972 {position:absolute;left:231px;top:125px;width:35px;height:26px;margin:0;color:WHITE;font-size:13pt;font-weight:300}
-#Headline973 {position:absolute;left:309px;top:112px;width:50px;height:40px;margin:0;color:white;font-size:12pt;line-height:70%;text-align:center}
+#Headline972 {position:absolute;left:84px;top:48px;width:35px;height:26px;margin:0;color:WHITE;font-size:13pt;font-weight:300}
+#Headline973 {position:absolute;left:145px;top:68px;width:50px;height:40px;margin:0;color:white;font-size:12pt;line-height:70%;text-align:center}
 #Headline973:hover {color:#FB9902}
 #Headline974 {position:absolute;left:327px;top:141px;width:14px;height:2px;margin:0;}
 #Headline975 {position:absolute;left:199px;top:90px;width:63px;height:18px;margin:0;color:white;font-size:11pt}
 #Headline975:hover {color:lime}
 #Headline975:focus {color:white}
-#Rectangle17 {position:absolute;left:132px;top:160px;width:112px;height:232px;margin:0;fill:#383838;stroke:#00FF00;stroke-width:1px}
-#Rectangle18 {position:absolute;left:248px;top:159px;width:112px;height:233px;margin:0;fill:#383838;stroke:#00FF00;stroke-width:1px}
+#Rectangle17 {position:absolute;left:129px;top:117px;width:112px;height:275px;margin:0;fill:#383838;stroke:#00FF00;stroke-width:1px}
+#Rectangle18 {position:absolute;left:248px;top:116px;width:112px;height:276px;margin:0;fill:#383838;stroke:#00FF00;stroke-width:1px}
 #Rectangle13 {position:absolute;left:-8px;top:1573px;width:122px;height:224px;margin:0;fill:#383838;stroke:#00FF00;stroke-width:1px}
 #Headline274 {position:absolute;left:5px;top:1610px;width:108px;height:67px;margin:0;color:white;font-size:9pt;font-weight:600;line-height:120%;text-align:center}
 #Headline274:hover {color:lime}
@@ -526,8 +525,8 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #Headline427 {position:absolute;left:318px;top:1549px;width:20px;height:21px;margin:0;color:#FF0000}
 #Headline437 {position:absolute;left:115px;top:1555px;width:86px;height:18px;margin:0;color:#00FFFF;font-size:10pt}
 #Headline438 {position:absolute;left:230px;top:1555px;width:86px;height:18px;margin:0;color:#00FFFF;font-size:10pt}
-#Rectangle15 {position:absolute;left:10px;top:161px;width:112px;height:231px;margin:0;fill:#383838;stroke:#00FF00;stroke-width:1px}
-#Headline233 {position:absolute;left:15px;top:162px;width:104px;height:81px;margin:0;color:white;font-size:8pt;font-weight:800;line-height:120%;text-align:center}
+#Rectangle15 {position:absolute;left:10px;top:118px;width:112px;height:274px;margin:0;fill:#383838;stroke:#00FF00;stroke-width:1px}
+#Headline233 {position:absolute;left:17px;top:128px;width:94px;height:106px;margin:0;color:#FEFE33;font-size:8pt;font-weight:800;line-height:120%;text-align:center;text-shadow:4px 4px 6px grey}
 #Headline233:hover {color:lime}
 #Headline233:focus {color:white}
 #SVGicon98 {position:absolute;left:10px;top:8px;width:41px;height:37px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
@@ -544,10 +543,10 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #TextInput262 {position:absolute;left:132px;top:37px;width:111px;height:21px;margin:0;color:#E0E0E0;font-family:Times New Roman,Times,serif;font-size:9pt;text-align:center;background-color:#383838}
 #Headline431 {position:absolute;left:-8px;top:1555px;width:86px;height:18px;margin:0;color:#00FFFF;font-size:10pt}
 #Headline433 {position:absolute;left:89px;top:1551px;width:20px;height:21px;margin:0;color:#FF0000}
-#Headline217 {position:absolute;left:136px;top:162px;width:106px;height:80px;margin:0;color:white;font-size:8pt;font-weight:800;line-height:120%;text-align:center}
+#Headline217 {position:absolute;left:139px;top:128px;width:89px;height:107px;margin:0;color:#FEFE33;font-size:8pt;font-weight:800;line-height:120%;text-align:center;text-shadow:4px 4px 6px grey}
 #Headline217:hover {color:lime}
 #Headline217:focus {color:white}
-#Headline265 {position:absolute;left:250px;top:160px;width:107px;height:81px;margin:0;color:white;font-size:8pt;font-weight:800;line-height:120%;text-align:center}
+#Headline265 {position:absolute;left:256px;top:126px;width:93px;height:110px;margin:0;color:#FEFE33;font-size:8pt;font-weight:800;line-height:120%;text-align:center;text-shadow:4px 4px 6px grey}
 #Headline265:hover {color:lime}
 #Headline265:focus {color:white}
 #Headline234 {position:absolute;left:9px;top:242px;width:107px;height:19px;margin:0;color:white;font-size:8pt;font-weight:600;line-height:120%;text-align:center}
@@ -661,7 +660,7 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #PushButton79 {position:absolute;left:217px;top:624px;width:26px;height:25px;margin:0;opacity:0.39}
 #custom1 {position:relative;width:100%;height:100%;overflow:auto;;background-color:#383838}
 #TextInput84 {position:absolute;left:28px;top:5076px;width:323px;height:104px;margin:0;}
-#Headline193 {position:absolute;left:8px;top:-2px;width:292px;height:44px;margin:0;color:white;font-size:14pt;font-weight:600;text-align:center}
+#Headline193 {position:absolute;left:8px;top:3px;width:292px;height:44px;margin:0;color:white;font-size:10pt;font-weight:600;text-align:center}
 #Headline193:hover {color:blue}
 #TextInput85 {position:absolute;left:29px;top:5185px;width:66px;height:40px;margin:0;}
 #SVGicon30 {position:absolute;left:297px;top:3px;width:52px;height:36px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
@@ -713,7 +712,7 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #TextArea157 {position:absolute;left:362px;top:5008px;width:349px;height:28px;margin:0;background-color:#E0E0E0}
 #TextArea158 {position:absolute;left:359px;top:5163px;width:349px;height:117px;margin:0;background-color:#A8A8A8}
 #TextArea159 {position:absolute;left:360px;top:5131px;width:349px;height:28px;margin:0;background-color:#E0E0E0}
-#Headline257 {position:absolute;left:30px;top:33px;width:245px;height:65px;margin:0;color:white;font-size:12pt;font-weight:600;text-align:center}
+#Headline257 {position:absolute;left:30px;top:45px;width:245px;height:60px;margin:0;color:white;font-size:11pt;font-weight:600;text-align:center}
 #Headline257:hover {color:blue}
 #Headline218 {position:absolute;left:736px;top:127px;width:15px;height:19px;margin:0;color:white;font-size:10pt}
 #Headline219 {position:absolute;left:733px;top:327px;width:15px;height:19px;margin:0;color:white;font-size:10pt}
@@ -786,7 +785,7 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #Headline62:hover {color:blue}
 #custom2 {position:relative;width:100%;height:100%;overflow:auto;;background-color:#383838}
 #Rectangle8 {position:absolute;left:0px;top:1px;width:741px;height:2583px;margin:0;fill:#383838;stroke:black;stroke-width:1px}
-#Headline214 {position:absolute;left:26px;top:15px;width:245px;height:58px;margin:0;color:white;font-size:16pt;font-weight:600;text-align:center}
+#Headline214 {position:absolute;left:4px;top:4px;width:306px;height:47px;margin:0;color:white;font-size:10pt;font-weight:600;text-align:center}
 #Headline214:hover {color:blue}
 #TextInput90 {position:absolute;left:36px;top:2671px;width:66px;height:40px;margin:0;}
 #SVGicon31 {position:absolute;left:304px;top:22px;width:52px;height:36px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
@@ -891,7 +890,7 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #TextArea530 {position:absolute;left:751px;top:1177px;width:330px;height:192px;margin:0;color:#383838;font-size:11pt;background-color:#E0E0E0}
 #TextInput47 {position:absolute;left:548px;top:4px;width:30px;height:33px;margin:0;font-size:9pt;font-weight:600}
 #TextInput53 {position:absolute;left:33px;top:3107px;width:323px;height:104px;margin:0;}
-#Headline191 {position:absolute;left:8px;top:7px;width:292px;height:51px;margin:0;color:white;font-size:14pt;font-weight:600;text-align:center}
+#Headline191 {position:absolute;left:8px;top:7px;width:292px;height:51px;margin:0;color:white;font-size:10pt;font-weight:600;text-align:center}
 #Headline191:hover {color:blue}
 #TextInput59 {position:absolute;left:34px;top:3216px;width:66px;height:40px;margin:0;}
 #SVGicon32 {position:absolute;left:299px;top:14px;width:52px;height:36px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
@@ -941,7 +940,7 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #TextArea605 {position:absolute;left:370px;top:1769px;width:349px;height:34px;margin:0;font-size:9pt;font-weight:600}
 #TextArea606 {position:absolute;left:369px;top:1805px;width:349px;height:34px;margin:0;font-size:9pt;font-weight:600;background-color:#E0E0E0}
 #TextArea607 {position:absolute;left:369px;top:1843px;width:349px;height:34px;margin:0;font-size:9pt;font-weight:600}
-#Headline200 {position:absolute;left:29px;top:49px;width:245px;height:65px;margin:0;color:white;font-size:12pt;font-weight:600;text-align:center}
+#Headline200 {position:absolute;left:29px;top:54px;width:273px;height:65px;margin:0;color:white;font-size:12pt;font-weight:600;text-align:center}
 #Headline200:hover {color:blue}
 #Headline201 {position:absolute;left:735px;top:30px;width:15px;height:19px;margin:0;color:white;font-size:10pt}
 #Headline203 {position:absolute;left:735px;top:102px;width:15px;height:19px;margin:0;color:white;font-size:10pt}
@@ -973,7 +972,7 @@ html{background:#eeeeee}body{background:rgba(255,255,255,0);position:absolute;to
 #PushButton18 {position:absolute;left:17px;top:191px;width:35px;height:31px;margin:0;}
 #TextArea462 {position:absolute;left:17px;top:133px;width:349px;height:41px;margin:0;background-color:#A8A8A8}
 #TextArea558 {position:absolute;left:72px;top:178px;width:294px;height:59px;margin:0;background-color:#A8A8A8}
-#Headline441 {position:absolute;left:111px;top:108px;width:86px;height:18px;margin:0;color:#00FFFF;font-size:10pt}
+#Headline441 {position:absolute;left:111px;top:110px;width:86px;height:18px;margin:0;color:#00FFFF;font-size:10pt}
 #SVGicon132 {position:absolute;left:6px;top:89px;width:32px;height:35px;margin:0;stroke:black;stroke-width:1px;fill:#A8A8A8}
 #SVGicon132:hover {fill:lime}
 #custom3a {position:relative;width:100%;height:100%;overflow:auto;;background-color:#383838}
