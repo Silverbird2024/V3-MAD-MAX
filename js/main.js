@@ -4728,6 +4728,7 @@ $scope.TextArea93_change = function() {localStorage.setItem("custom3",$App.custo
 $scope.Headline59_click = function() {$scope.GotoPage( "custom1a" );};
 $scope.Headline60_click = function() {$scope.GotoPage( "custom1a" );};
 $scope.Headline61_click = function() {$scope.GotoPage( "custom1a" );};
+$scope.PushButton18_click = function() {$.get("https://raw.githubusercontent.com/Silverbird2024/V3-MAD-MAX/main/colours.txt", function(response){$App.colours = response;});};
 });
 NeoApp.controller("game1_Ctrl", function($scope,$rootScope,$route,$timeout,$filter,$window,$animate) {
 $App.NAB.PageNumber = 2;
